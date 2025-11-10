@@ -1,0 +1,2 @@
+# CT-Scan-for-Orthopaedic-at-Crystal-Radiology-Precision-Imaging-for-Better-Bone-and-Joint-Health
+A CT scan (Computed Tomography) uses rotating X-rays and computer technology to create highly detailed cross-sectional images of the body. These images are then combined to form a three-dimensional (3D) view of your bones, joints, and internal structures — giving doctors an in-depth look that standard X-rays often miss.
